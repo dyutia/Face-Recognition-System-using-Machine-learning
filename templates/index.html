@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<title>Facial Recognition Authentication</title>
+		<link
+			rel="stylesheet"
+			type="text/css"
+			href="{{ url_for('static', filename='style.css') }}"
+		/>
+	</head>
+	<body>
+		<div class="main-container">
+			<h2>Facial Recognition System</h2>
+
+			<div class="card">
+				<h3>Enroll User (Webcam)</h3>
+				<form action="/enroll" method="POST">
+					<input
+						type="text"
+						name="username"
+						placeholder="Enter your name"
+						required
+					/><br />
+					<button type="submit">Enroll</button>
+				</form>
+				<p class="instructions">
+					Press 'c' in the webcam window to capture 5 images. Press 'q' to quit.
+				</p>
+			</div>
+
+			<div class="card">
+				<h3>Train Model</h3>
+				<a href="/train"><button>Train</button></a>
+			</div>
+
+			<div class="card">
+				<h3>Live Authentication</h3>
+				<a href="/authenticate"><button>Authenticate</button></a>
+			</div>
+		</div>
+	</body>
+</html>

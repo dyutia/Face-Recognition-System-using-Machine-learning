@@ -1,0 +1,75 @@
+/* General */
+body {
+	font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+	background-color: #121212;
+	color: #f0f0f0;
+	margin: 0;
+	padding: 0;
+	text-align: center;
+}
+
+/* Container */
+.main-container {
+	width: 100%;
+	max-width: 600px;
+	margin: 50px auto;
+}
+
+/* Cards */
+.card {
+	background-color: #1e1e1e;
+	padding: 30px 20px;
+	margin: 20px 0;
+	border-radius: 10px;
+	box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+}
+
+/* Headings */
+h2 {
+	font-size: 28px;
+	margin-bottom: 40px;
+	color: #00e676;
+}
+
+h3 {
+	font-size: 22px;
+	margin-bottom: 15px;
+	color: #80cbc4;
+}
+
+/* Buttons */
+button {
+	background: linear-gradient(45deg, #00e676, #1de9b6);
+	border: none;
+	padding: 12px 30px;
+	font-size: 16px;
+	border-radius: 8px;
+	cursor: pointer;
+	color: #121212;
+	font-weight: bold;
+	transition: 0.3s;
+}
+
+button:hover {
+	background: linear-gradient(45deg, #1de9b6, #00bfa5);
+	transform: scale(1.05);
+}
+
+/* Inputs */
+input[type="text"] {
+	width: 80%;
+	padding: 10px;
+	margin: 10px 0;
+	border-radius: 6px;
+	border: 1px solid #555;
+	background-color: #2a2a2a;
+	color: #f0f0f0;
+	font-size: 16px;
+}
+
+/* Instructions */
+.instructions {
+	font-size: 14px;
+	color: #b0b0b0;
+	margin-top: 10px;
+}
